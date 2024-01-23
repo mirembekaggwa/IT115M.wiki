@@ -1,0 +1,5 @@
+## The Difference between High-Level and Low-Level Languages
+
+High level languages need to be processed by the computer before they can run. They are useful for programming in a more human-readable natural syntax. They essentially need to be translated (compiled) from human to computer in order to run. Some examples of these are Python and Javascript. The vast majority of consumer software is written in high level languages
+
+Low level languages are ready to use by the computer. They are called low level because they are low down, close to the hardware of the computer. They utilize the instruction sets of the hardware they are designed to operate so they run extremely efficiently. Low level code is therefore very specific to a particular system architecture, so it can't be easily used for different types of computers. Examples of these are C,  Assembly, and Fortran. Operating systems are written mostly in low level languages.
