@@ -1,4 +1,4 @@
-*## *Artificial Intelligence:**
+## Artificial Intelligence
 
 AI ingests big data and analyzes it to determine future performance through patterns of action of the named system. The bot takes a few examples of different stages of data and learns to present similar information to the user through multiple examples. 
 
