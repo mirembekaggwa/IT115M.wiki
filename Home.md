@@ -1,3 +1,3 @@
 Welcome to the MK wiki!
 
-[MK:Artificial Intelligence](./"ArtificialIntelligence"), [Jacob:The Difference between Hi-Level and Low-Level Languages](./"The_Difference_between_Hi-Level_and_Low-LevelLanguages"), [Kayla:Linux](./"Linux")
+[MK:Artificial Intelligence](./"Artificial_Intelligence"), [Jacob:The Difference between Hi-Level and Low-Level Languages](./"The_Difference_between_Hi-Level_and_Low-LevelLanguages"), [Kayla:Linux](./"Linux")
